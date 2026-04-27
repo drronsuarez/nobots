@@ -1,0 +1,2 @@
+# nobots
+part of podCOIN
